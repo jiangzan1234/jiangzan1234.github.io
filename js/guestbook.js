@@ -1,7 +1,7 @@
 (function () {
     'use strict';
 
-    var ACCESS_KEY = '';
+    var ACCESS_KEY = '764f031f-1380-4fd6-814c-50d8808eee73';
     var MAIL_TO = '3132925766@qq.com';
     var ENDPOINT = 'https://api.web3forms.com/submit';
 
@@ -137,10 +137,9 @@
         return fetch(ENDPOINT, {
             method: 'POST',
             headers: {
-                'Content-Type': 'application/json',
                 Accept: 'application/json'
             },
-            body: JSON.stringify({
+            body: new URLSearchParams({
                 access_key: ACCESS_KEY,
                 subject: '树屋留言 · ' + name,
                 from_name: '留言树屋',

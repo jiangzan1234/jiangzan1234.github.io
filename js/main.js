@@ -71,9 +71,6 @@
         return '夜深了';
     }
 
-    function isDesktop() {
-        return window.innerWidth >= 990;
-    }
 
     // 加载动画（至少展示 0.6 秒，避免一闪而过）
     var bootAt = performance.now();
@@ -130,9 +127,6 @@
 
     // 更多内容浮层
     function toggleMore() {
-        if (!isDesktop()) {
-            return;
-        }
         var opened = container.classList.toggle('mores');
         changeTitle.textContent = opened ? 'Oops !' : 'Hello World !';
         changeSub.textContent = opened ? '再点一下就能收起来' : '嘿嘿，欢迎你来参观';

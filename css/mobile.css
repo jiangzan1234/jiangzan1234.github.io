@@ -105,7 +105,7 @@
 
     .message {
         max-width: 100%;
-        pointer-events: none;
+        pointer-events: auto;
     }
 
     .link-card {
@@ -196,7 +196,7 @@
     }
 }
 
-@media (max-width: 390px) {
+@media (max-width: 359px) {
     .main-img img {
         display: none;
     }
@@ -240,5 +240,55 @@
 }
 
 .menus .col.times {
-    display: none;
+    display: block;
+}
+
+@media (max-width: 720px) {
+    .mores .col.left {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .mores > .row {
+        display: none;
+    }
+
+    .mores .menu {
+        display: none;
+    }
+
+    .more {
+        background: rgb(20 20 26 / 68%);
+        backdrop-filter: blur(16px);
+    }
+
+    .more {
+        width: 90%;
+        right: 5%;
+        top: 4%;
+        height: 86%;
+        padding: 18px;
+        overflow-y: auto;
+    }
+
+    .more .row {
+        gap: 10px;
+    }
+
+    .menus .row.rightone {
+        gap: 8px;
+    }
+
+    .weather {
+        flex-wrap: wrap;
+        font-size: 0.85rem;
+    }
+
+    .weather span {
+        white-space: nowrap;
+    }
+
+    .timeshow {
+        font-size: 0.85rem;
+    }
 }
