@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="给辞烬（蒋灿）留言的树屋。">
+    <title>留言树屋 · 辞烬</title>
+    <link rel="icon" href="./favicon.ico">
+    <link rel="stylesheet" href="./lib/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/page.css">
+</head>
+
+<body>
+    <main class="page">
+        <a class="back" href="./index.html"><i class="fa-solid fa-arrow-left"></i>返回主页</a>
+
+        <header class="page-head">
+            <h1 class="page-title">留言树屋</h1>
+        </header>
+
+        <section class="aurora">
+            <div class="aurora-col">
+                <h2 class="aurora-title">留言建议</h2>
+                <label class="field">
+                    <span>昵称</span>
+                    <input type="text" id="guest-name" maxlength="20" placeholder="请输入你的昵称" autocomplete="off">
+                </label>
+                <label class="field">
+                    <span>邮箱</span>
+                    <input type="email" id="guest-email" maxlength="60" placeholder="方便我回信，可以不填"
+                        autocomplete="email">
+                </label>
+                <label class="field">
+                    <span>留言</span>
+                    <textarea id="guest-message" maxlength="300" placeholder="想说的话写在这里"></textarea>
+                </label>
+                <div class="aurora-actions">
+                    <button class="aurora-btn" id="guest-clear" type="button">清空</button>
+                    <button class="aurora-btn" id="guest-submit" type="button">提交</button>
+                </div>
+                <p class="form-tip" id="form-tip">留言会留在本机，并同步到我的邮箱</p>
+            </div>
+
+            <div class="aurora-col">
+                <h2 class="aurora-title">留言板<span class="board-count" id="guest-count">0</span></h2>
+                <ul class="board-list" id="guest-list"></ul>
+            </div>
+        </section>
+
+        <nav class="page-nav">
+            <a href="./hobbies.html">兴趣爱好</a>
+            <a href="./my-music.html">我的音乐</a>
+            <a href="./books.html">我的书单</a>
+            <a href="./guestbook.html" aria-current="page">留言树屋</a>
+        </nav>
+
+        <p class="page-foot">© 2026 蒋灿 · 模板参考 imsyy</p>
+    </main>
+
+    <script src="./js/guestbook.js"></script>
+    <script src="./js/wallpaper.js"></script>
+</body>
+
+</html>

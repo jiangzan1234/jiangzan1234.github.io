@@ -1,0 +1,128 @@
+#loading-box {
+    position: fixed;
+    inset: 0;
+    z-index: 999998;
+}
+
+.loading-left-bg,
+.loading-right-bg {
+    position: fixed;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    background-color: rgb(81 81 81 / 80%);
+    backdrop-filter: blur(10px);
+    transition: transform 0.8s cubic-bezier(0.42, 0, 0, 1.01);
+}
+
+.loading-left-bg {
+    left: 0;
+}
+
+.loading-right-bg {
+    right: 0;
+}
+
+body.loaded .loading-left-bg {
+    transform: translateX(-100%);
+}
+
+body.loaded .loading-right-bg {
+    transform: translateX(100%);
+}
+
+body.loaded #loading-box {
+    visibility: hidden;
+    pointer-events: none;
+    transition: visibility 0s 0.9s;
+}
+
+body.loaded .spinner-box {
+    opacity: 0;
+    transition: opacity 0.35s;
+}
+
+.spinner-box {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loader {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    perspective: 800px;
+}
+
+.inner {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+}
+
+.inner.one {
+    border-bottom: 3px solid #efeffa;
+    animation: rotate-one 1s linear infinite;
+}
+
+.inner.two {
+    border-right: 3px solid #efeffa;
+    animation: rotate-two 1s linear infinite;
+}
+
+.inner.three {
+    border-top: 3px solid #efeffa;
+    animation: rotate-three 1s linear infinite;
+}
+
+.loading-word {
+    position: absolute;
+    transform: translateY(64px);
+    text-align: center;
+    color: #fff;
+}
+
+.loading-title {
+    margin: 20px 10px 4px;
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+}
+
+.loading-text {
+    font-size: 0.9rem;
+    color: rgb(255 255 255 / 75%);
+}
+
+@keyframes rotate-one {
+    from {
+        transform: rotateX(35deg) rotateY(-45deg) rotateZ(0deg);
+    }
+
+    to {
+        transform: rotateX(35deg) rotateY(-45deg) rotateZ(360deg);
+    }
+}
+
+@keyframes rotate-two {
+    from {
+        transform: rotateX(50deg) rotateY(10deg) rotateZ(0deg);
+    }
+
+    to {
+        transform: rotateX(50deg) rotateY(10deg) rotateZ(360deg);
+    }
+}
+
+@keyframes rotate-three {
+    from {
+        transform: rotateX(35deg) rotateY(55deg) rotateZ(0deg);
+    }
+
+    to {
+        transform: rotateX(35deg) rotateY(55deg) rotateZ(360deg);
+    }
+}
