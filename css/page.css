@@ -128,6 +128,22 @@ body::before {
     color: rgb(255 255 255 / 55%);
 }
 
+.book-cover {
+    flex: 0 0 auto;
+    width: 96px;
+    height: 134px;
+    margin-left: 8px;
+    border-radius: 6px;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgb(0 0 0 / 38%);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.row-card:hover .book-cover {
+    transform: translateY(-3px) rotate(-1deg);
+    box-shadow: 0 14px 26px rgb(0 0 0 / 45%);
+}
+
 .row-body {
     flex: 1;
     min-width: 0;
@@ -529,5 +545,11 @@ body::before {
     .row-card {
         gap: 12px;
         padding: 16px;
+    }
+
+    .book-cover {
+        width: 68px;
+        height: 95px;
+        margin-left: 4px;
     }
 }
