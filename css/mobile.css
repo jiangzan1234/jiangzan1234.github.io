@@ -289,6 +289,19 @@
     }
 
     .timeshow {
-        font-size: 0.85rem;
+        font-size: 0.82rem;
+    }
+
+    .time-text {
+        font-size: clamp(1.45rem, 6.6vw, 2.3rem);
+        letter-spacing: 0;
+    }
+
+    .time {
+        padding: 14px;
+    }
+
+    .hitokoto-text {
+        font-size: 0.95rem;
     }
 }
