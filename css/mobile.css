@@ -190,6 +190,11 @@
         margin-right: 0;
     }
 
+    .closebox {
+        top: calc(6% + 12px);
+        right: calc(10% + 12px);
+    }
+
     .more {
         width: 88%;
         right: 6%;
